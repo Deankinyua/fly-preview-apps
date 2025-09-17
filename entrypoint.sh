@@ -104,7 +104,7 @@ fi
 
 # Import any required secrets
 if [ -n "$INPUT_SECRETS" ]; then
-  echo $INPUT_SECRETS | tr " " "\n" | flyctl secrets import --app "$app"
+  echo $INPUT_SECRETS | flyctl secrets import --app "$app"
 fi
 
 # Trigger the deploy of the new version.
